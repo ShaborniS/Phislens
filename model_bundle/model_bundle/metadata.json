@@ -1,0 +1,135 @@
+{
+ "name": "mlphil_url_risk",
+ "created_utc": "2026-11-11T16:22:48+00:00",
+ "feats": [
+  "host_len",
+  "n_labels",
+  "sub_labels",
+  "max_label_len",
+  "host_digits",
+  "host_hyphens",
+  "host_entropy",
+  "sld_len",
+  "sld_digits",
+  "sld_hyphens",
+  "suffix_len",
+  "suffix_is_cc",
+  "is_ip",
+  "punycode",
+  "platform",
+  "shortener",
+  "has_port",
+  "userinfo",
+  "path_len",
+  "path_depth",
+  "query_len",
+  "n_params",
+  "file_ext",
+  "path_digits_ratio",
+  "path_entropy",
+  "max_token_len",
+  "pct_count",
+  "embedded_url",
+  "double_slash",
+  "brand_in_sub",
+  "brand_in_path",
+  "brand_in_sld_mixed",
+  "lure_words_host",
+  "lure_words_path",
+  "tilde",
+  "at_in_path",
+  "is_root",
+  "is_shallow",
+  "lookalike_d1",
+  "lookalike_d2",
+  "brand_token_in_host",
+  "lm_sld",
+  "lm_min3",
+  "vowel_ratio",
+  "consonant_run",
+  "tld_id",
+  "s_host",
+  "s_path"
+ ],
+ "thr_high": 0.9551346465440215,
+ "thr_medium": 0.7804435375641766,
+ "best_iteration": 1664,
+ "text_blocks": {
+  "host": [
+   "host"
+  ],
+  "path": [
+   "path",
+   "word"
+  ]
+ },
+ "config": {
+  "PDB_TRAIN_ROWS": 200000,
+  "PDB_TEST_ROWS_PER_HALF": 12000,
+  "PYPI_PACKAGES": 15000,
+  "PYPI_WEIGHT": 8.0,
+  "MAJESTIC_CAP": 180000,
+  "TRANCO_TOP": 15000,
+  "TEXT_FOLDS": 4,
+  "SGD_ALPHA": 2e-06,
+  "GBM_LR": 0.05,
+  "GBM_LEAVES": 63,
+  "GBM_MIN_CHILD": 200,
+  "GBM_MAX_ROUNDS": 3000,
+  "ALERT_MAX_FPR": 0.03,
+  "REVIEW_MAX_FPR": 0.1,
+  "STABILITY_SEEDS": 5,
+  "CV_FOLDS": 5,
+  "BOOTSTRAP": 1000,
+  "HF_FRACTION": 1.0
+ },
+ "verdict": "ADVISORY_WITH_CAVEATS",
+ "data_provenance": {
+  "hf_urls": {
+   "path": "/kaggle/working/data/urls.json",
+   "url": "https://huggingface.co/datasets/ealvaradob/phishing-dataset/resolve/main/urls.json",
+   "bytes": 73157496,
+   "sha256": "32cfba42892c915b041a3f0ca6ffd0f484b2590c4c2ca91b13d3ea1330b2c9bd",
+   "recorded_utc": "2026-11-11T15:44:10+00:00"
+  },
+  "majestic": {
+   "path": "/kaggle/working/data/majestic_million.csv",
+   "url": "https://downloads.majestic.com/majestic_million.csv",
+   "bytes": 80420307,
+   "sha256": "c339aeb22f369341c37ca2c6ca8112dbed2f1f4d6922f820edf38677a66cf720",
+   "recorded_utc": "2026-11-11T15:44:15+00:00"
+  },
+  "tranco": {
+   "path": "/kaggle/working/data/top-1m.csv.zip",
+   "url": "https://tranco-list.eu/top-1m.csv.zip",
+   "bytes": 9684791,
+   "sha256": "7e32b6f83ad8a6c6d1fd081aba850ddb3aa48171a5bc14235fc0d683287d557f",
+   "recorded_utc": "2026-11-11T15:44:17+00:00"
+  },
+  "phishing_database": {
+   "path": "/kaggle/working/data/pdb_active.txt",
+   "url": "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-links-ACTIVE.txt",
+   "bytes": 65823890,
+   "sha256": "be4a179b3ac92b7135595b459c2c9867fe681c12209489dd99517db8407a67c6",
+   "recorded_utc": "2026-11-11T15:44:23+00:00"
+  },
+  "openphish": {
+   "path": "/kaggle/working/data/openphish_feed.txt",
+   "url": "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt",
+   "bytes": 15000,
+   "sha256": "dc0b6ce5980079fe706b70c5da4914838136939d168797295314234921dfd049",
+   "recorded_utc": "2026-11-11T15:44:23+00:00"
+  },
+  "curated": {
+   "files": 33,
+   "source": "raw.githubusercontent.com (list above)"
+  },
+  "pypi_links": {
+   "path": "/kaggle/working/data/pypi_links.txt",
+   "sha256": "7688d7c39b9eebf5de3e03660d58fefda3876f947a02d00cd30586e18e931e83"
+  }
+ },
+ "version": "mlphil_url_v6",
+ "thr_alert": 0.9551346465440215,
+ "thr_review": 0.7804435375641766
+}

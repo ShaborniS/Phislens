@@ -1,0 +1,15 @@
+{
+  "labels": {
+    "0": "LEGITIMATE",
+    "1": "SPAM",
+    "2": "PHISHING"
+  },
+  "max_length": 384,
+  "tail_tokens": 96,
+  "temperature": 1.5402880907058716,
+  "phishing_threshold": 0.05,
+  "uncertain_below": 0.6,
+  "base_model": "distilbert-base-uncased",
+  "trained": "2026-11-11 09:44",
+  "version": "v6"
+}

@@ -1,0 +1,500 @@
+{
+ "verdict": "ADVISORY_WITH_CAVEATS",
+ "thr_high": 0.9551346465440215,
+ "thr_medium": 0.7804435375641766,
+ "criteria": {
+  "ext phishing recall (PhishingDatabase) >= 0.80": {
+   "value": 0.8453,
+   "target": 0.8,
+   "passed": true
+  },
+  "ext phishing recall (OpenPhish) >= 0.75": {
+   "value": 0.619,
+   "target": 0.75,
+   "passed": false
+  },
+  "ext benign false alert (Tranco homepages) <= 0.05": {
+   "value": 0.0275,
+   "target": 0.05,
+   "passed": true
+  },
+  "ext benign false alert (curated links) <= 0.05": {
+   "value": 0.0151,
+   "target": 0.05,
+   "passed": true
+  },
+  "internal test benign false alert <= 0.05": {
+   "value": 0.003,
+   "target": 0.05,
+   "passed": true
+  },
+  "internal test phishing recall >= 0.85": {
+   "value": 0.7631,
+   "target": 0.85,
+   "passed": false
+  }
+ },
+ "results": [
+  {
+   "split": "val",
+   "cohort": "HF",
+   "label": "benign",
+   "n": 38169,
+   "metric": "false_alert",
+   "rate_HIGH": 0.004165684193979407,
+   "ci_lo": 0.003567546142509266,
+   "ci_hi": 0.004863617127531389,
+   "rate_HIGH_or_MED": 0.017553512012366056
+  },
+  {
+   "split": "val",
+   "cohort": "Majestic_roots",
+   "label": "benign",
+   "n": 11855,
+   "metric": "false_alert",
+   "rate_HIGH": 0.0018557570645297342,
+   "ci_lo": 0.001225880995947154,
+   "ci_hi": 0.0028083629044221604,
+   "rate_HIGH_or_MED": 0.009363137916490932
+  },
+  {
+   "split": "val",
+   "cohort": "PyPI_readme_links",
+   "label": "benign",
+   "n": 1792,
+   "metric": "false_alert",
+   "rate_HIGH": 0.013392857142857142,
+   "ci_lo": 0.009016349412323994,
+   "ci_hi": 0.01985115365486644,
+   "rate_HIGH_or_MED": 0.0390625
+  },
+  {
+   "split": "val",
+   "cohort": "ALL_benign",
+   "label": "benign",
+   "n": 51816,
+   "metric": "false_alert",
+   "rate_HIGH": 0.0039563069322217075,
+   "ci_lo": 0.003451343969771471,
+   "ci_hi": 0.00453481436592237,
+   "rate_HIGH_or_MED": 0.016423498533271578
+  },
+  {
+   "split": "val",
+   "cohort": "HF",
+   "label": "phishing",
+   "n": 35862,
+   "metric": "recall",
+   "rate_HIGH": 0.7276504377893035,
+   "ci_lo": 0.7230188408378404,
+   "ci_hi": 0.7322332691327835,
+   "rate_HIGH_or_MED": 0.8123919469075902
+  },
+  {
+   "split": "val",
+   "cohort": "PhishingDatabase_train",
+   "label": "phishing",
+   "n": 19841,
+   "metric": "recall",
+   "rate_HIGH": 0.8361473716042538,
+   "ci_lo": 0.8309320668192317,
+   "ci_hi": 0.8412325371499796,
+   "rate_HIGH_or_MED": 0.9083715538531324
+  },
+  {
+   "split": "val",
+   "cohort": "ALL_phishing",
+   "label": "phishing",
+   "n": 55703,
+   "metric": "recall",
+   "rate_HIGH": 0.7662962497531551,
+   "ci_lo": 0.7627636502053796,
+   "ci_hi": 0.7697921225344961,
+   "rate_HIGH_or_MED": 0.8465791788593074
+  },
+  {
+   "split": "test",
+   "cohort": "HF",
+   "label": "benign",
+   "n": 79877,
+   "metric": "false_alert",
+   "rate_HIGH": 0.003505389536412234,
+   "ci_lo": 0.0031187139847334414,
+   "ci_hi": 0.00393981780491176,
+   "rate_HIGH_or_MED": 0.014660039811209735
+  },
+  {
+   "split": "test",
+   "cohort": "Majestic_roots",
+   "label": "benign",
+   "n": 23437,
+   "metric": "false_alert",
+   "rate_HIGH": 0.0008106839612578401,
+   "ci_lo": 0.0005190757725261646,
+   "ci_hi": 0.0012659053210151406,
+   "rate_HIGH_or_MED": 0.00682681230532918
+  },
+  {
+   "split": "test",
+   "cohort": "PyPI_readme_links",
+   "label": "benign",
+   "n": 3689,
+   "metric": "false_alert",
+   "rate_HIGH": 0.00623475196530225,
+   "ci_lo": 0.004158204508797475,
+   "ci_hi": 0.009338572803871388,
+   "rate_HIGH_or_MED": 0.022770398481973434
+  },
+  {
+   "split": "test",
+   "cohort": "ALL_benign",
+   "label": "benign",
+   "n": 107003,
+   "metric": "false_alert",
+   "rate_HIGH": 0.003009261422576937,
+   "ci_lo": 0.0026984340423370423,
+   "ci_hi": 0.0033557719316800686,
+   "rate_HIGH_or_MED": 0.01322392830107567
+  },
+  {
+   "split": "test",
+   "cohort": "HF",
+   "label": "phishing",
+   "n": 76038,
+   "metric": "recall",
+   "rate_HIGH": 0.72449301664957,
+   "ci_lo": 0.7213062062067035,
+   "ci_hi": 0.7276571453513727,
+   "rate_HIGH_or_MED": 0.8093716299744864
+  },
+  {
+   "split": "test",
+   "cohort": "PhishingDatabase_train",
+   "label": "phishing",
+   "n": 39499,
+   "metric": "recall",
+   "rate_HIGH": 0.8374136054077318,
+   "ci_lo": 0.8337419474945205,
+   "ci_hi": 0.8410196396633607,
+   "rate_HIGH_or_MED": 0.907466011797767
+  },
+  {
+   "split": "test",
+   "cohort": "ALL_phishing",
+   "label": "phishing",
+   "n": 115537,
+   "metric": "recall",
+   "rate_HIGH": 0.7630975358543151,
+   "ci_lo": 0.7606371416637269,
+   "ci_hi": 0.765540435307336,
+   "rate_HIGH_or_MED": 0.8429074668720843
+  },
+  {
+   "split": "ext_dev",
+   "cohort": "Curated_link_lists",
+   "label": "benign",
+   "n": 4446,
+   "metric": "false_alert",
+   "rate_HIGH": 0.020917678812415654,
+   "ci_lo": 0.017106200613926793,
+   "ci_hi": 0.025556321315788492,
+   "rate_HIGH_or_MED": 0.054206027890238415
+  },
+  {
+   "split": "ext_dev",
+   "cohort": "Tranco_roots",
+   "label": "benign",
+   "n": 5577,
+   "metric": "false_alert",
+   "rate_HIGH": 0.029944414559799175,
+   "ci_lo": 0.025784764359651442,
+   "ci_hi": 0.03475117118224165,
+   "rate_HIGH_or_MED": 0.0998744844898691
+  },
+  {
+   "split": "ext_dev",
+   "cohort": "OpenPhish_feed",
+   "label": "phishing",
+   "n": 136,
+   "metric": "recall",
+   "rate_HIGH": 0.7352941176470589,
+   "ci_lo": 0.655424390111397,
+   "ci_hi": 0.8022367394257408,
+   "rate_HIGH_or_MED": 0.8382352941176471
+  },
+  {
+   "split": "ext_dev",
+   "cohort": "PhishingDatabase_ACTIVE",
+   "label": "phishing",
+   "n": 12000,
+   "metric": "recall",
+   "rate_HIGH": 0.8425833333333334,
+   "ci_lo": 0.835957697735548,
+   "ci_hi": 0.8489897024950913,
+   "rate_HIGH_or_MED": 0.91375
+  },
+  {
+   "split": "ext_test",
+   "cohort": "Curated_link_lists",
+   "label": "benign",
+   "n": 4448,
+   "metric": "false_alert",
+   "rate_HIGH": 0.01506294964028777,
+   "ci_lo": 0.011879035494069816,
+   "ci_hi": 0.019083760485014475,
+   "rate_HIGH_or_MED": 0.044964028776978415
+  },
+  {
+   "split": "ext_test",
+   "cohort": "Tranco_roots",
+   "label": "benign",
+   "n": 5609,
+   "metric": "false_alert",
+   "rate_HIGH": 0.027455874487430913,
+   "ci_lo": 0.023492140190031652,
+   "ci_hi": 0.03206643225648364,
+   "rate_HIGH_or_MED": 0.09591727580673917
+  },
+  {
+   "split": "ext_test",
+   "cohort": "OpenPhish_feed",
+   "label": "phishing",
+   "n": 147,
+   "metric": "recall",
+   "rate_HIGH": 0.6190476190476191,
+   "ci_lo": 0.5384595311498068,
+   "ci_hi": 0.6935721680503757,
+   "rate_HIGH_or_MED": 0.7142857142857143
+  },
+  {
+   "split": "ext_test",
+   "cohort": "PhishingDatabase_ACTIVE",
+   "label": "phishing",
+   "n": 12000,
+   "metric": "recall",
+   "rate_HIGH": 0.8453333333333334,
+   "ci_lo": 0.8387534245801539,
+   "ci_hi": 0.8516922155453069,
+   "rate_HIGH_or_MED": 0.91375
+  }
+ ],
+ "invariance": {
+  "http://": 0.0,
+  "https://": 0.0,
+  "https://www.": 0.0,
+  "UPPER host": 0.0,
+  "trailing / on homepage": 0.0,
+  ":443 default port": 0.0,
+  "#fragment": 0.0,
+  "+ utm_source tracking param": 0.0
+ },
+ "perturbation": [
+  {
+   "perturbation": "+ ?lang=en",
+   "mean |\u0394|": 0.1339117628394272,
+   "p95 |\u0394|": 0.5792917676770961,
+   "band flip rate": 0.146,
+   "benign pushed up a band": 0.001445086705202312,
+   "phishing pushed down a band": 0.1844059405940594
+  },
+  {
+   "perturbation": "+ ?ref=newsletter",
+   "mean |\u0394|": 0.11425164143038313,
+   "p95 |\u0394|": 0.479030631987856,
+   "band flip rate": 0.14066666666666666,
+   "benign pushed up a band": 0.01300578034682081,
+   "phishing pushed down a band": 0.15594059405940594
+  },
+  {
+   "perturbation": "+ ?id=12345",
+   "mean |\u0394|": 0.07859278252258203,
+   "p95 |\u0394|": 0.352328583497475,
+   "band flip rate": 0.094,
+   "benign pushed up a band": 0.04046242774566474,
+   "phishing pushed down a band": 0.06683168316831684
+  }
+ ],
+ "seed_stability": [
+  {
+   "split": "test",
+   "cohort": "HF",
+   "label": "benign",
+   "main_model": 0.003505389536412234,
+   "seed_mean": 0.003447800994028319,
+   "seed_std": 0.0001263141906243794,
+   "seed_min": 0.0032800430662143043,
+   "seed_max": 0.0035679857781338808
+  },
+  {
+   "split": "test",
+   "cohort": "Majestic_roots",
+   "label": "benign",
+   "main_model": 0.0008106839612578401,
+   "seed_mean": 0.0007594828689678713,
+   "seed_std": 7.632608192174047e-05,
+   "seed_min": 0.000682681230532918,
+   "seed_max": 0.0008533515381661475
+  },
+  {
+   "split": "test",
+   "cohort": "PyPI_readme_links",
+   "label": "benign",
+   "main_model": 0.00623475196530225,
+   "seed_mean": 0.005963675792897804,
+   "seed_std": 0.0005071370814277503,
+   "seed_min": 0.005421523448088913,
+   "seed_max": 0.006505828137706696
+  },
+  {
+   "split": "test",
+   "cohort": "ALL_benign",
+   "label": "benign",
+   "main_model": 0.003009261422576937,
+   "seed_mean": 0.002945711802472828,
+   "seed_std": 0.0001151057016173541,
+   "seed_min": 0.0027943141781071558,
+   "seed_max": 0.0030466435520499426
+  },
+  {
+   "split": "test",
+   "cohort": "HF",
+   "label": "phishing",
+   "main_model": 0.72449301664957,
+   "seed_mean": 0.7208001262526631,
+   "seed_std": 0.0029542265610627357,
+   "seed_min": 0.7166416791604198,
+   "seed_max": 0.7237959967384728
+  },
+  {
+   "split": "test",
+   "cohort": "PhishingDatabase_train",
+   "label": "phishing",
+   "main_model": 0.8374136054077318,
+   "seed_mean": 0.8344920124560116,
+   "seed_std": 0.0015813156648716345,
+   "seed_min": 0.8317678928580471,
+   "seed_max": 0.835793311223069
+  },
+  {
+   "split": "test",
+   "cohort": "ALL_phishing",
+   "label": "phishing",
+   "main_model": 0.7630975358543151,
+   "seed_mean": 0.7596683313570545,
+   "seed_std": 0.0024474078243796465,
+   "seed_min": 0.7560002423466076,
+   "seed_max": 0.762084873244069
+  },
+  {
+   "split": "ext_test",
+   "cohort": "Curated_link_lists",
+   "label": "benign",
+   "main_model": 0.01506294964028777,
+   "seed_mean": 0.015557553956834533,
+   "seed_std": 0.0007852630034430294,
+   "seed_min": 0.014838129496402877,
+   "seed_max": 0.016861510791366906
+  },
+  {
+   "split": "ext_test",
+   "cohort": "Tranco_roots",
+   "label": "benign",
+   "main_model": 0.027455874487430913,
+   "seed_mean": 0.02824032804421466,
+   "seed_std": 0.0008419125657420281,
+   "seed_min": 0.02692101978962382,
+   "seed_max": 0.029238723480121232
+  },
+  {
+   "split": "ext_test",
+   "cohort": "OpenPhish_feed",
+   "label": "phishing",
+   "main_model": 0.6190476190476191,
+   "seed_mean": 0.5918367346938775,
+   "seed_std": 0.013605442176870763,
+   "seed_min": 0.5782312925170068,
+   "seed_max": 0.6054421768707483
+  },
+  {
+   "split": "ext_test",
+   "cohort": "PhishingDatabase_ACTIVE",
+   "label": "phishing",
+   "main_model": 0.8453333333333334,
+   "seed_mean": 0.8421333333333333,
+   "seed_std": 0.0016547490578466561,
+   "seed_min": 0.8394166666666667,
+   "seed_max": 0.8436666666666667
+  }
+ ],
+ "grouped_cv": [
+  {
+   "fold": 0,
+   "n": 170425,
+   "AUC": 0.9873956996700353,
+   "AP": 0.9867389044873712,
+   "recall_at_3pct_FPR": 0.89879831688548
+  },
+  {
+   "fold": 1,
+   "n": 155838,
+   "AUC": 0.9850805741676207,
+   "AP": 0.986371498768974,
+   "recall_at_3pct_FPR": 0.883177033492823
+  },
+  {
+   "fold": 2,
+   "n": 161890,
+   "AUC": 0.9857524051766092,
+   "AP": 0.9867257354390524,
+   "recall_at_3pct_FPR": 0.8856294463346737
+  },
+  {
+   "fold": 3,
+   "n": 171301,
+   "AUC": 0.9803849796329313,
+   "AP": 0.9801591847311837,
+   "recall_at_3pct_FPR": 0.8510173154795916
+  },
+  {
+   "fold": 4,
+   "n": 146563,
+   "AUC": 0.9839188779078382,
+   "AP": 0.9867652919978046,
+   "recall_at_3pct_FPR": 0.8846946312638495
+  }
+ ],
+ "bootstrap": [
+  {
+   "cohort": "Curated_link_lists",
+   "groups": 3815,
+   "rate": 0.01506294964028777,
+   "boot_lo": 0.011437413854964601,
+   "boot_hi": 0.018851089393836815,
+   "boot_std": 0.001916864571046691
+  },
+  {
+   "cohort": "OpenPhish_feed",
+   "groups": 132,
+   "rate": 0.6190476190476191,
+   "boot_lo": 0.5364238410596026,
+   "boot_hi": 0.7006802721088435,
+   "boot_std": 0.04250821599549935
+  },
+  {
+   "cohort": "PhishingDatabase_ACTIVE",
+   "groups": 11802,
+   "rate": 0.8453333333333334,
+   "boot_lo": 0.8387622269831011,
+   "boot_hi": 0.8520094508188819,
+   "boot_std": 0.0033511353617304233
+  },
+  {
+   "cohort": "Tranco_roots",
+   "groups": 5609,
+   "rate": 0.027455874487430913,
+   "boot_lo": 0.023350864681761455,
+   "boot_hi": 0.03173471206988768,
+   "boot_std": 0.0022012222463092634
+  }
+ ]
+}

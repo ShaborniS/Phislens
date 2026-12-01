@@ -1,0 +1,8 @@
+source,emails,empty_subject_pct,empty_body_pct,dup_body_within_source_pct
+CEAS_08,39154,0.1,0.0,2.7
+Enron,29767,0.7,0.0,1.6
+Ling,2859,2.2,0.0,0.3
+Nazario,1565,0.3,0.3,3.3
+Nigerian_Fraud,3332,1.2,0.0,2.5
+SpamAssassin,5809,0.3,0.1,0.7
+phishing_pot,8497,0.5,1.0,9.5

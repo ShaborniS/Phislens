@@ -1,0 +1,419 @@
+row_id,source,label,y,pred,verdict,p_legit,p_spam,p_phish,text
+Enron:25115,Enron,LEGITIMATE,0,2,UNCERTAIN,0.4256255030632019,0.34358540177345276,0.23078911006450653,"subject: pnm to buy electric utilitity operations of western resources
+body: pnm to buy electric utility operations of western resources
+public service company of new mexico and western resources said that both
+companies ' boards of directors approved an agreement under which pnm will
+acquire the western resources electric utility operations in a tax - free ,
+stock - for - stock transaction . unde"
+Enron:12014,Enron,LEGITIMATE,0,1,SPAM,0.008695806376636028,0.945288896560669,0.04601529613137245,"subject: who sais choice markets don ' t work .
+body: yours at 11 million ( papier massion ) .
+lavo"
+Enron:10766,Enron,LEGITIMATE,0,1,SPAM,0.08085113763809204,0.8987596035003662,0.0203892532736063,"subject: fw : attack on america . . . .
+body: not for the faint - hearted"
+Enron:13368,Enron,LEGITIMATE,0,1,SPAM,0.0250390637665987,0.9566875696182251,0.018273361027240753,"subject: cinergy is closed !
+body: cinergy is officially closed and money has been received . it was a great team effort and a real credit to everyone ' s ability to pull together for a common purpose .
+cheers to the whole group ! ! ! !
+don"
+Enron:1844,Enron,LEGITIMATE,0,1,SPAM,0.16090473532676697,0.8176231980323792,0.021472062915563583,"subject: good answer
+body: "" . . . if my people , who are called by my name , will humble themselves and
+pray and seek my face and turn from their wicked ways , then will i hear
+from heaven and will forgive their sin and will heal their land . "" - 2
+chronicles 7 : 14
+bryant gumbel recently interviewed billy graham ' s daughter .
+gumbel : "" why didn ' t god stop this or do something about this ? ""
+"
+Enron:12808,Enron,LEGITIMATE,0,2,PHISHING,0.11699044704437256,0.8181717991828918,0.06483779847621918,"subject: re :
+body: once you do , you can never go back . it will interfere with every dinner , theatre , social event you plan . but it is quite powerful for communications and managing a group while traveling .
+- - - - - - - - - - - - - - - - - - - - - - - - - -
+sent from my blackberry wireless handheld ( www . blackberry . net )"
+Enron:6314,Enron,LEGITIMATE,0,2,PHISHING,0.6364068388938904,0.24668556451797485,0.11690757423639297,"subject: forma platnosci z "" inzynierie finansowa ""
+body: uprzejmie informuje , ze przyjmujemy czeki , ale niechetnie . wysokie koszty
+przy realizacji czekow .
+gdyby rodziana sz . pana wplacila naleznosc w zlotowkach , to odpadna koszta
+bankowe - 5 $ . naleznosc w zl wynosi 81 zl lub 99 zl ( lot ) .
+w liscie pomylilam sie ? - zamiast 25 , 25 $ napisalam 15 , 25 $ . przepraszam .
+wplacenie pieniedz"
+Enron:25520,Enron,LEGITIMATE,0,2,PHISHING,0.6386565566062927,0.17597196996212006,0.18537142872810364,"subject: updated contact list
+body: please find attached our most recent updated contact list ."
+Enron:16536,Enron,LEGITIMATE,0,1,SPAM,0.12484476715326309,0.8457928895950317,0.029362305998802185,"subject: jargon is . . . .
+body: 2 : the technical terminology or characteristic idiom of a special activity or group
+3 : obscure and often pretentious language marked by circumlocutions and long words
+bottom of form 0"
+Enron:16314,Enron,LEGITIMATE,0,2,UNCERTAIN,0.27089470624923706,0.5014020800590515,0.22770322859287262,"subject: this is in the new california generator contract
+body: 1 . limitation of liability and waiver of consequential damages . notwithstanding anything herein to the contrary , the remedies provided under this confirmation letter and master agreement are the exclusive remedies available to the parties . under no circumstances shall the maximum aggregate liability of epmi for damages under this "
+Enron:22243,Enron,LEGITIMATE,0,2,UNCERTAIN,0.43720951676368713,0.22779381275177002,0.33499664068222046,"subject: congratulations on your promotion
+body: congratulations on your promotion !
+regards ,
+eugenio"
+Enron:12605,Enron,LEGITIMATE,0,2,PHISHING,0.17963941395282745,0.11680084466934204,0.7035596966743469,"subject: there was no cash trading today due to veterans day . few utilities were in as a result . here is what we saw today .
+body: won ' t take our name aep mirant powerex limited tenor morgan stanley ( < 90 days ) reliant ( balance of the year ) allegheny ( balance of the year ) will only buy from us el paso transalta dynegy coral aquila calpine will sell to us only idacorp deal by deal sempra"
+Enron:3338,Enron,LEGITIMATE,0,1,SPAM,0.030414441600441933,0.9460073709487915,0.023578187450766563,"subject: clickathome portal is here !
+body: version 2 . 0 of the clickathome portal is now available !
+log into www . clickathome . net now , from work or home !
+access the pep system through the portal !
+choose your reviewers and fill out your evaluations in the comfort and privacy of your home !
+outlook web access and ehronline will be available soon !
+the clickathome portal is fully customizabl"
+Enron:25861,Enron,LEGITIMATE,0,2,PHISHING,0.651279866695404,0.026681367307901382,0.32203876972198486,"subject: allocation order
+body: michelle ,
+to answer your question on the allocation order is ; lst primary to primary
+2 nd primary to alternate ( inside )
+3 rd alternate to primary ( inside )
+4 th alternate to alternate ( inside )
+5 th primary to alternate ( outside )
+6 th alternate to primary ( outside )
+7 th alternate to alternate ( outside )
+8 th overrun / interuptible"
+Enron:12417,Enron,LEGITIMATE,0,2,PHISHING,0.1090252697467804,0.6528427600860596,0.23813197016716003,"subject: strictly confidential
+body: non - commercial chart to follow .
+regards , nella"
+Enron:22239,Enron,LEGITIMATE,0,2,PHISHING,0.7455692291259766,0.12484579533338547,0.12958502769470215,"subject: congratulations
+body: on a well - deserved recognition . i always look up to you as someone who can
+get things done in the friendliest manner possible .
+vasant"
+Enron:1569,Enron,LEGITIMATE,0,2,PHISHING,0.9204545617103577,0.024080714210867882,0.055464621633291245,"subject: print again
+body: thanks love you
+- kim 2 . txt"
+Enron:21694,Enron,LEGITIMATE,0,1,SPAM,0.04321136325597763,0.9363198280334473,0.02046884037554264,"subject: e . paris - risk guy
+body: someone mentioned this guy was really good - is he available ? is he good ?
+b ."
+Enron:1575,Enron,LEGITIMATE,0,1,SPAM,0.09110767394304276,0.8924167156219482,0.01647559367120266,"subject: please note my new email address
+body: effective today , please send future correspondence to me at : staceykn @ yahoo . com . thanks ."
+Enron:22113,Enron,LEGITIMATE,0,1,SPAM,0.3051659166812897,0.679511547088623,0.015322508290410042,"subject: celebrate texas excellence
+body: the ex - students ' association of the university of texas brings this texas
+independence
+day commemoration to you . if you have any comments or suggestions
+contact us at comments @ alumni . utexas . edu . please do not respond to this
+message
+using the "" reply "" function . to be removed from our mailing list see
+instructions at the
+bottom of this message "
+Enron:16390,Enron,LEGITIMATE,0,1,SPAM,0.16818895936012268,0.8160197734832764,0.01579129509627819,"subject: damn the weather ! ! ! !
+body: hey there ! !
+oh i was sooo upset ! it didn ' t rain , thunder , sprinkle shoot it wasn ' t even
+humid or misty ! i got screwed ! : ) ok it wasn ' t all that bad . i actually
+had a really great time . imagine someone actually going on vacation to see
+it pour rain . sick sick individual !
+let ' s see the first day all we did was tour the city and allow lil ' "
+Enron:25600,Enron,LEGITIMATE,0,2,PHISHING,0.1987728476524353,0.07332506030797958,0.7279021739959717,"subject: power outage outages - free information !
+body: energy argus ' power plant outages service now comes complete with real - time updates , sent to you immediately via instant messenger . if you would like more information , please click on the link below .
+if you would like to be removed from all future emails ,
+please click on the link below ."
+Enron:22246,Enron,LEGITIMATE,0,2,PHISHING,0.7143689393997192,0.14314542710781097,0.14248567819595337,"subject: promotion
+body: congratulations ! ! ! ! !"
+Enron:6633,Enron,LEGITIMATE,0,2,PHISHING,0.012538001872599125,0.015041104517877102,0.9724209904670715,"subject: rodrigo lamas - best wishes
+body: i would like to take the opportunity to let you know i have resigned today .
+i wish you all the best in your carreer and in life .
+regards
+rodrigo lamas"
+Enron:11659,Enron,LEGITIMATE,0,1,SPAM,0.00847569853067398,0.9856082201004028,0.005916071590036154,"subject: bibi email
+body: pb 996 @ yahoo . com"
+Enron:25712,Enron,LEGITIMATE,0,1,SPAM,0.015892155468463898,0.9744344353675842,0.009673419408500195,"subject: special delivery from marble slab creamery !
+body: you have been sent a virtual marble slab creamery ice
+cream cone ! it was sent to you by mr . lokay at jlokay @ yahoo . com
+to pick up your cone , visit the pick - up window at
+http : / / www . marbleslab . com / cone / pickup . htm and enter your
+special code : [num]"
+Enron:24796,Enron,LEGITIMATE,0,2,PHISHING,0.7603304386138916,0.06079963967204094,0.17886990308761597,"subject: fw : have you ever been this tired ? this is really cute !
+body: as moms , i think you have ! ! !
+bonnie hitschel
+210 - 283 - 2456
+- have you ever been this tired . jpg"
+Enron:22216,Enron,LEGITIMATE,0,2,PHISHING,0.7172039151191711,0.12884439527988434,0.1539517045021057,"subject: promotion
+body: congratulations - well done ! ! !"
+Enron:13905,Enron,LEGITIMATE,0,1,SPAM,0.3608046770095825,0.6188363432884216,0.020359013229608536,"subject: thank you for using register . com
+body: dear louise ,
+thank you for using register . com to submit
+swissreenergy . com for registration .
+a host of helpful register . com tools and services come with
+swissreenergy . com .
+take advantage of the following at no additional charge :
+- a 3 page web site with our firststepsite ( tm ) tool !
+http : / / www . firststepsite . com /
+- a personaliz"
+Enron:16514,Enron,LEGITIMATE,0,2,PHISHING,0.6488597393035889,0.0873863473534584,0.26375386118888855,"subject: summary - judge ' s recommendation re retroactive refunds
+body: commenting on his general perception of the settlement conference , the chief judge , in his down home manner , did not miss the opportunity to say that "" you can take a horse to water but you can ' t make him drink . "" below is a cliff notes version of the judge ' s report and recommendation issued at 4 : 49 pm today . attac"
+Enron:1781,Enron,LEGITIMATE,0,2,PHISHING,0.8251699805259705,0.06194041669368744,0.11288956552743912,"subject: your amazon . com order ( # 104 - [num] - [num] )
+body: hello from amazon . com .
+we ' re writing to confirm that we have processed your refund for
+$ 18 . 00 for the above - referenced order .
+this amount should appear as a credit on your next credit card statement .
+for more information about this refund , please visit your account
+( http : / / www . amazon . com / your - account ) to vi"
+Enron:16537,Enron,LEGITIMATE,0,1,SPAM,0.3474879264831543,0.630338728427887,0.022173389792442322,"subject: stranger ? ? ?
+body: hi there stranger !
+well i haven ' t spoken to you or heard from you in a few days and i ' m just
+checkin ' to see that my lil ' buddy in portland isn ' t working himself too
+hard . as you know i tried to call you tonight but then had to leave for a
+workout and a scrimmage soccer game . i am so sore ! it ' s out of control !
+ok so down to the real reason i ' m writing"
+Enron:22377,Enron,LEGITIMATE,0,2,PHISHING,0.8637466430664062,0.016479922458529472,0.11977341771125793,"subject: please grant access : application request ( kker - 4 rrjnr )
+body: security resource line item request kker - 4 rrjnr has been submitted for your
+processing .
+to view the request , double click your left mouse button on the notes
+document link below ."
+Enron:1609,Enron,LEGITIMATE,0,2,PHISHING,0.9200491309165955,0.02626652456820011,0.05368423834443092,"subject: fw : whose needs ? ? ? ? ? ? ? ?
+body: > perfect ! ! ! ! ! ! ! ! !
+>
+> * * proprietary * *
+>
+> a husband and wife are getting all snugly
+> > > in bed . the passion is heating up . but then the wife stops and says
+> "" i
+> > > don ' t feel like it , i just want you to hold me . "" the husband says
+> > > "" what ? ? "" the wife explains that he must not be in tune with her
+> > emotional
+> > > n"
+Enron:25770,Enron,LEGITIMATE,0,1,SPAM,0.006002885289490223,0.9883827567100525,0.005614311434328556,"subject: as a promising energy professional . . .
+body: industry sources have identified you as a promising energy professional and we invite you to join our free and exclusive spencer stuart talent network ( sstn ) member database . sstn is a leadership development and recruitment service from one of the premier executive search firms in the world . we invite you to register today at http : / / w"
+Enron:1586,Enron,LEGITIMATE,0,1,SPAM,0.03245554119348526,0.9552097320556641,0.012334694154560566,"subject: me again
+body: did you survive bid week ?
+i hear you lost another employee ( stacey ) . if you need someone to work for you i suppose i ' m free ( in a freedom sense , not $ ) . do you have any staff left ?
+just giving you a hard time . ( like you need one )
+gotta run . almost have my * & % $ # ! ! @ # taxes done . if people had to write a personal check every quarter for their taxes ther"
+Enron:1845,Enron,LEGITIMATE,0,1,SPAM,0.055026959627866745,0.9306878447532654,0.014285136014223099,"subject: dear all
+body: if you wish to find out more about the mission in
+kosovo , you can find news and photos at
+"" www . kforonline . com "" .
+take care , mark
+do you yahoo ! ?
+get your free @ yahoo . co . uk address at http : / / mail . yahoo . co . uk
+or your free @ yahoo . ie address at http : / / mail . yahoo . ie"
+Enron:6744,Enron,LEGITIMATE,0,2,PHISHING,0.7941781878471375,0.05800434947013855,0.147817462682724,"subject: resume for wichai narongwanich
+body: i was able to retrieve his resume . please print out a hard copy for your
+files ."
+Enron:12301,Enron,LEGITIMATE,0,1,SPAM,0.09416589885950089,0.8957250118255615,0.010109069757163525,"subject: fw : governance paper - draft one
+body: hi guys - here is my first attempt at this paper . happy to incorporate
+any comments !
+thx
+ursula
+- gov . doc
+visit our website at http : / / www . ubswarburg . com
+this message contains confidential information and is intended only
+for the individual named . if you are not the named addressee you
+should not disseminate , distribute or copy this e -"
+Enron:1162,Enron,LEGITIMATE,0,2,PHISHING,0.8722084760665894,0.036442581564188004,0.09134890139102936,"subject: re : union gas - doehrman # 1
+body: the new sitara ticket # is [num]"
+Enron:1667,Enron,LEGITIMATE,0,1,SPAM,0.06726688146591187,0.915404736995697,0.017328383401036263,"subject: young families egg hunt
+body: bammelyoungfamilies
+- - - - - - - - - - - - - - - - - - - - - - - - - - - listbot sponsor - - - - - - - - - - - - - - - - - - - - - - - - - -
+start your own free email list at http : / / www . listbot . com / links / joinlb
+to unsubscribe , write to - unsubscribe @ listbot . com"
+Enron:1924,Enron,LEGITIMATE,0,2,UNCERTAIN,0.5983295440673828,0.055241260677576065,0.3464292287826538,"subject: new desk in sitara
+body: please give me shout if you have any questions ( [num] )
+chao !"
+Enron:25105,Enron,LEGITIMATE,0,2,PHISHING,0.6505999565124512,0.03473390266299248,0.31466612219810486,"subject: erequest password
+body: your erequest ' s password is 6136
+to use this password , go to the erequest website and click on non - corp logon .
+put in your email address and the password above and click log in , and you
+will log into erequest ."
+Enron:13989,Enron,LEGITIMATE,0,1,SPAM,0.14698673784732819,0.8056735992431641,0.04733971506357193,"subject: financial news , online technology fails to see off established
+body: markets
+please find the above article attached"
+Enron:8493,Enron,LEGITIMATE,0,1,SPAM,0.32718488574028015,0.6546484231948853,0.018166694790124893,"subject: command confirmation request ( 4 e 46 c 824 )
+body: your command :
+subscribe frbnyrmagl vince kaminski
+has been received . you must now reply to this message ( as explained
+below ) to complete your subscription . the purpose of this confirmation
+procedure is to check that the address listserv is about to add to the
+list for your subscription is reachable . this is a typical procedure for
+"
+Enron:10788,Enron,LEGITIMATE,0,2,PHISHING,0.7772173881530762,0.17265330255031586,0.05012931302189827,"subject: earnings
+body: calger
+$ 42 pastoria
+$ 7 q 2 & $ 10 q 3 fountain valley
+$ 2 7 eas
+$ 3 . 5 delta
+$ 7 m cdwr option
+$ 80 m to date"
+Enron:25804,Enron,LEGITIMATE,0,2,PHISHING,0.01415081974118948,0.04125618189573288,0.9445929527282715,"subject: your valpak . com "" print later "" link
+body: below is the link to the print - ready valpak . com savings page you requested . this link will remain active for the next 48 hours so that you may print at your convenience . click here to print your saved couponsshare your good savings sense . forward this link to a friend so they can print and save too ."
+Enron:1635,Enron,LEGITIMATE,0,1,SPAM,0.03117109090089798,0.9327613115310669,0.036067597568035126,"subject: wassup - south park
+body: - wassupsouthparkl . exe"
+Ling:1294,Ling,LEGITIMATE,0,1,SPAM,0.13827471435070038,0.837933361530304,0.02379196509718895,"subject: foreign language culture
+body: conference organizer : faculty of foreign languages laboratory of communicative teaching through cultural interaction . kursk state pedagogical university . 33 radischev street , kursk [num] , russia tel . ( 071 22 ) 2-73 - 61 fax . ( 0712 ) [num] e-mail : kgpu @ home . sovtest . ru international conference : the voice of the foreign language culture tentati"
+Ling:39,Ling,LEGITIMATE,0,1,SPAM,0.1375149041414261,0.8444797992706299,0.018005335703492165,"subject: job announcement - academia sinica
+body: job announcement institute of history and philology , academia sinica the linguistics division of the institute of history and philology , academia sinica invites applications from citizens of the republic of china for research positions with the possibility toward tenure track posts . the area of specialization is open , but preference will be giv"
+Ling:8,Ling,LEGITIMATE,0,1,SPAM,0.21646592020988464,0.7695826888084412,0.013951404951512814,"subject: foreign language in commercials
+body: content - length : 1937 greetings ! i ' m wondering if someone out there can identify the languages used in two recent ibm commercials . they have out a series of three ads with people in different countries talking about ibm equipment and services . one ad has two old gentlemen walking along what looks like the seine , speaking french . a second ad h"
+Ling:63,Ling,LEGITIMATE,0,1,SPAM,0.06279241293668747,0.9037553071975708,0.03345228359103203,"subject: palindromes
+body: hi you all out there ! i am a total fan ( atic ) of palindromes , such as "" a man , a plan , a canal - panama "" or "" in girum imus nocte et consumimur igni "" - expressions which read from behind result either in the same message or , even more interesting , in new , other , however meaningful message . i assume there are many palindromes i do not know yet , so i would ju"
+Ling:2651,Ling,LEGITIMATE,0,1,SPAM,0.15796881914138794,0.8278583288192749,0.014172875322401524,"subject: program on indigenous languages of brazil
+body: a typo in my recent announcement about the specialization program on indigenous languages of brazil has been brought to my attention by several list members . the program intends to prepare linguists to do research on indigenous languages from brazil providing intensive training on methodologies for description and analysis of data as well a"
+Ling:2151,Ling,LEGITIMATE,0,1,SPAM,0.2561444342136383,0.7251733541488647,0.01868218369781971,"subject: job announcement
+body: position announcement french lexicographer compuserve , the world 's largest online information service is seeking a part-time ( approx . 15 hours per week ) french lexicographer to assist in development of its online english - french machine translation service . the french lexicographer will perform the following duties : collect and analyze english and french tex"
+Ling:2113,Ling,LEGITIMATE,0,1,SPAM,0.026649577543139458,0.9549421072006226,0.01840829662978649,"subject: george aditjondro
+body: dr george aditjondro , a prominent indonesian academic at satya wacana university in salatiga , central java , remains at risk of imminent arrest for his peaceful academic and political activities . he was not arrested on 8 october because he was not in the country at the time . he has since returned , and on 12 october , dr aditjondro received a second summons on "
+Ling:682,Ling,LEGITIMATE,0,1,UNCERTAIN,0.3728799521923065,0.5847355723381042,0.04238452389836311,"subject: new books : multimedia language courses
+body: these exciting , easy-to - use multimedia language courses ( chinese , french , portuguese and spanish ) offer 20 interactive lessons covering a range of everyday travel , business , and leisure situations . developed from the highly successful print and audio series , these courses feature sound , academically-proven principles for acquiring "
+Ling:2669,Ling,LEGITIMATE,0,2,PHISHING,0.7075794339179993,0.05384957045316696,0.23857098817825317,"subject: update , ausschreibung professur allgemeine sprachwissenschaft
+body: hinweise zur bewerbung auf eine c4 - professur fuer allgemeine sprachwissenschaft an der universitaet heidelberg : die ausschreibung ist erschienen in "" ausschreibungsdienst des deutschen hochschulverbandes "" , ausgabe 3 - i vom 12 . januar 1995 , rheinallee 18 , d- [num] bonn , telefon + 49 228 36 40 02 , fax + 49 228 3"
+Ling:1062,Ling,LEGITIMATE,0,1,UNCERTAIN,0.44119614362716675,0.5427447557449341,0.01605909690260887,"subject: point of contact in thailand
+body: dear netters , i 'd like to know the point of contact at chulalongkorn university in thailand . i learned that they have done some research in thai natural language proccessing , particually in word boundary segmentation . any information on this ( such as e-mail address , fax number or surface mail address ) will be appreciated . please reply to me dire"
+Ling:2024,Ling,LEGITIMATE,0,1,UNCERTAIN,0.41324400901794434,0.560552179813385,0.02620381861925125,"subject: ii jornadas de linguistica aborigen
+body: ii jornadas de linguistica aborigen buenos aires , argentina 15-18 de noviembre de 1994 facultad de filosofia y letras instituto de linguistica comision organizadora ana gerzenstein ana fernandez garay lucia golluscio pedro viegas barros yolanda gutierrez secretaria : susana b . andreotta programa de actividades academicas pre-jornadas seminario d"
+Ling:1398,Ling,LEGITIMATE,0,1,SPAM,0.19953273236751556,0.7869758009910583,0.013491432182490826,"subject: new journal - - information
+body: call for papers and articles ! first announcement for a new journal i n f o r m a t i o n issn : 1343-4500 an international journal for publishing original research papers and survey articles in chinese , japanese and english covering all areas of sciences and technologies . high quality research papers and survey articles are solicited , covering the sco"
+Ling:726,Ling,LEGITIMATE,0,1,SPAM,0.38179928064346313,0.6054993867874146,0.012701316736638546,"subject: towards culturally situated agents
+body: * * * call for papers and participation * * * issues in cross cultural communication "" towards culturally situated agents "" http : / / www . nttmsc . com . my / kido / pricai98cfp . html 24th of november 1998 , singapore introduction culture underlies every aspect of social behavior and influences communication style , personality , character , mot"
+Ling:1625,Ling,LEGITIMATE,0,1,SPAM,0.3011838495731354,0.6796627640724182,0.019153380766510963,"subject: fsmnlp ' 98 preliminary program and call for participation
+body: the preliminary program for fsmnlp ' 98 international workshop on finite state methods in natural language processing is now available . the program and the text version of a registration form follows . more information as well as postscript and pdf forms of the registration form can be obtained from http : / / www . nlp . c"
+Ling:12,Ling,LEGITIMATE,0,2,PHISHING,0.012097978964447975,0.04232178255915642,0.9455801844596863,"subject: korean software for macintosh
+body: dear sir / madam , would you please send me any information about korean software for macintosh , iatl proceedings ?"
+Ling:1153,Ling,LEGITIMATE,0,1,SPAM,0.1544356644153595,0.8319727182388306,0.013591558672487736,"subject: endangered languages - edinburgh , sept 98 - call for registration
+body: endangered languages - what role for the the specialist ? - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - edinburgh , scotland - 25-27 september 1998 call for registration the conference will provide a forum for researchers and activists working for the maintenance of"
+Ling:2158,Ling,LEGITIMATE,0,1,SPAM,0.00812438316643238,0.9860156774520874,0.005860011093318462,"subject: translators needed for women for women !
+body: i am posting the following message for my friends who are not on the list : * would you like to use your language skills to help women survivors of the war in bosnia and croatia ? women for women , a u . s . based , nonprofit sponsorship program sending letters and money each month to the region , is desperately seeking volunteer translators "
+Ling:2754,Ling,LEGITIMATE,0,1,SPAM,0.02524036169052124,0.966152548789978,0.008607043884694576,"subject: sem : tocharian
+body: blockseminar : g . pinault ( professeur ` l ' universiti de clermont - ferrand - directeur ` l ' iphi ive ) einf | hrung tocharisch fu berlin , 22 . - 26 . sept . 1997 http : / / titus . uni-frankfurt . de / curric / colloq . htm # berlin97"
+Ling:2159,Ling,LEGITIMATE,0,1,SPAM,0.019998770207166672,0.9708774089813232,0.00912385992705822,"subject: re : 3 . 403 human subjects
+body: i am not clear about the laws outside the uk but surely the problem with using human subjects speaking is copyright ? unless you have clearance fronm them use of theri words in an y ' published ' form might contravene their rights . certaibly authors of ' authetntic ' , aterr / materials have faced this issue for soime time ."
+Ling:1128,Ling,LEGITIMATE,0,2,UNCERTAIN,0.4240047335624695,0.1539304554462433,0.4220648407936096,"subject: ausschreibung professur universitaet heidelberg
+body: am sprachwissenschaftlichen institut der universitaet heidelberg ist ab sofort der lehrstuhl fuer allgemeine sprachwissenschaft ( nachfolge prof . dr . klaus heger ) zu besetzen . der bewerber / die bewerberin sollte sich mit den theoretischen und methodologische grundlagen der linguistik nicht nur im rahmen einer einzelsprache , sonde"
+Ling:2612,Ling,LEGITIMATE,0,1,SPAM,0.026862312108278275,0.9613537192344666,0.011783942580223083,"subject: linguist list corrections
+body: full - time associate or full professorships from april 1996 english language program french language program german language program nagoya university of commerce and business administration invites applications from associate or full professors with relevant academic and teaching experience . a doctorate degree in linguistics , education or relevant regio"
+Ling:2688,Ling,LEGITIMATE,0,1,UNCERTAIN,0.4115620255470276,0.560570240020752,0.027867751196026802,"subject: summary and acknowledgments : [ n + v ] verbal compounds
+body: content - length : 5298 summary and acknowledgments on [ n + v ] verbs . in march , we sent a message about [ n + v ] verbal compounds . we were working on this kind of compounds in catalan and we wished to know what happen in other languages . we also asked for references . we received some messages . we briefly sum them up i"
+Ling:2544,Ling,LEGITIMATE,0,1,SPAM,0.18756575882434845,0.7737513184547424,0.03868290036916733,"subject: the collected works of bronislaw pilsudski
+body: alfred f . majewicz ( editor ) the collected works of bronislaw pilsudski volume 1 . the aborigines of sakhalin 1998 . 23 x 15 , 5 cm . xviii , 792 pages cloth dm 478 , - / approx . us $ 299 . 00 trends in linguistics . documentation 15 - 1 volume 2 . materials for the study of the ainu language and folklore ( cracow 1912 ) 1998 . 23 x 15 ,"
+Ling:773,Ling,LEGITIMATE,0,1,SPAM,0.20823442935943604,0.777359127998352,0.014406449161469936,"subject: translation
+body: john benjamins publishing would like to call your attention to the following new title in the field of translation : a practical guide to software localization bert esselink 1998 . 280 pp . languages in world directories , 3 us / canada : pb : 1 [num] 743 8 price : usd 24 . 95 cloth : 1 [num] 742 x price : usd 63 . 00 rest of the world : pb : 90 272 1954 0 nlg 50 . 00 cl"
+Ling:2796,Ling,LEGITIMATE,0,1,SPAM,0.04029807448387146,0.9428681135177612,0.016833769157528877,"subject: new research institute
+body: g . a . i . l . a . _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ grupo autonomo de investigaciones en linguistica aplicada san juan - argentina dear fellow linguists ; it is a great honor to introduce you to a new research institute that has its headquarters in san juan , a province in the north-west of argentina , south america . we are concerned mainly "
+Ling:756,Ling,LEGITIMATE,0,1,SPAM,0.31619179248809814,0.6661210656166077,0.017687121406197548,"subject: new books on human cognitive processing
+body: john benjamins publishing would like to call your attention to the following new title in the field of human cognitive processing : the contemporary theory of metaphor a perspective from chinese
+ning yu the primary objective of this book is to contribute to the contemporary theory of metaphor from the viewpoint of chinese so as to help place t"
+Ling:1769,Ling,LEGITIMATE,0,1,SPAM,0.06809618324041367,0.9196441769599915,0.012259671464562416,"subject: analysis of rap data
+body: dear linguists , some time ago , there was a message posted to the list about the linguistic analysis of data from rap music lyrics . would anyone pursuing this line please get in touch with dr . alexandra vella , university of malta , on : avella @ unimt . mt thank you very much . martin zammit institute of linguistics university of malta"
+Ling:2421,Ling,LEGITIMATE,0,1,SPAM,0.11226697266101837,0.870941698551178,0.01679137721657753,"subject: books : uralic
+body: memoires de la societe finno - ougrienne vol . 230 : etelaviron murteen sanaston alkuper . itamerensuomalaista etymologiaa [ the origin of vocabulary in the south estonian dialect . finnic etymology ] by eino koponen . ( isbn 952-5150 - 18 - 6 ) 296 p . eino koponen 's ph . d . thesis provides an etymological inventory of the vocabulary characteristic of the extremely"
+Ling:2225,Ling,LEGITIMATE,0,1,SPAM,0.21798978745937347,0.7617084383964539,0.02030177414417267,"subject: new e - mail network
+body: a n n o u n c i n g asling - l : the e-mail network for people interested in sign linguistics ! this network has been established to discuss linguistic issues related to signed languages . all areas of linguistics will be discussed including syntax , acquisition , phonology , morphology , psycholinguistics , cognition , etc . to subscribe to the network , send a"
+Ling:1792,Ling,LEGITIMATE,0,1,SPAM,0.06739433109760284,0.9184445738792419,0.014161049388349056,"subject: looking for hans - heinrich waengler
+body: dear linguist members , i am interested in comparable x - ray pictures of german and english articulation . ingolf franke zeughausstrasse 31 d- [num] trier germany e-mail : fran2801 @ pcmail . uni-trier . de"
+Ling:1409,Ling,LEGITIMATE,0,1,UNCERTAIN,0.48489683866500854,0.501956582069397,0.013146573677659035,"subject: bisca-98
+body: bisca-98 - bolzano international school in cognitive analysis unfolding perceptual continua > from ecology of perception to cognition recent problems raised by artificial intelligence and cognitive sciences such as the perception of forms , the recognition of natural languages , the problems of common sense , naive physics , and consequently the need for direct and non-prop"
+Ling:1875,Ling,LEGITIMATE,0,2,UNCERTAIN,0.3418179452419281,0.5975183844566345,0.06066371127963066,"subject: les temps du passe francais et leur enseignement
+body: atelier international les temps du passe francais et leur enseignement 24 et 25 mars 1999 aston university ( birmingham , angleterre ) les formes du passe constituent un ecueil pour l ' apprentissage du francais langue etrangere ; meme les apprenants des niveaux les plus eleves echouent a matriser leur emploi . si le manque d ' equiva"
+Ling:2687,Ling,LEGITIMATE,0,1,SPAM,0.028462180867791176,0.960627555847168,0.010910325683653355,"subject: sum : recursos para el espanol ( spanish resources )
+body: aqui envio un resumen de respuestas acerca de recursos linguisticos existentes para el espanol . here i send a summary of answers about available spanish resources . gracias a / thanks to : gerardo arrarte fernando sanchez leon ruthanna barnett alice carlberger rodrigo santurio james l . fidelholtz cesar romani joerge koch jose l "
+Ling:1850,Ling,LEGITIMATE,0,1,SPAM,0.1778588742017746,0.8033332824707031,0.018807819113135338,"subject: call for participation rochebrune 1999
+body: call for participation rochebrune 1999 journees de rochebrune : rencontres interdisciplinaires sur les systemes complexes naturels et artificiels 1er au 5 fevrier 1999 appel participation - - - - - - - - - - - - - - - - - - - - - theme des journees 1999 toutes indications disponibles : http : / / www . idiap . ch / ~ glotin / rb99 conflits des "
+Ling:229,Ling,LEGITIMATE,0,1,SPAM,0.15577533841133118,0.825259804725647,0.01896487921476364,"subject: summary of names of days
+body: dear linguists , in the december 15 issue of linguist i posted a request for examples of deictic expressions for the names of days either side of "" today "" . here is the summary of what i obtained . the response was overwhelming - a total of 70 linguist subscribers sent replies . many , many thanks to all of you who contributed . quite a number of respondent"
+Ling:337,Ling,LEGITIMATE,0,1,SPAM,0.029573455452919006,0.9445018172264099,0.025924764573574066,"subject: jeonju university , chonju , s . korea
+body: our language learning center is looking for an english native speaker to teach english conversation to undergraduate students in my university . thus , plese advertise the following to the linguist if it is possible ; we are looking for english native speakers to teach english conversation in jeonju university , chonju , s . korea . qualificati"
+Ling:1191,Ling,LEGITIMATE,0,1,SPAM,0.19754864275455475,0.7773358821868896,0.02511540800333023,"subject: journees de rochebrune 99
+body: 1st call for papers - - - - - - - - - - - - - - - - - - - - - journes de rochebrune 1999 : rencontres interdisciplinaires sur les systmes complexes naturels et artificiels appel communications thme des journes 1999 toutes indications disponibles : http : / / www . idiap . ch / ~ glotin / rb99 . html conflits des interprtations et interprtation des conflits "
+Ling:2578,Ling,LEGITIMATE,0,1,UNCERTAIN,0.46055659651756287,0.5262235999107361,0.013219844549894333,"subject: summary : double - dutch and youthese / pig latin
+body: my original query was posted on jul 12 1997 in linguist ( re : 8 . 1048 ) and asked for data on : ( a ) secret signalization codes among children approaching ( but still not having fully reached ) the age of adolescence , particularly so-called "" double - dutch "" ( a more or less invariant standard syllable is inserted into every wor"
+Ling:387,Ling,LEGITIMATE,0,2,PHISHING,0.05002041161060333,0.044061701744794846,0.9059179425239563,"subject: est-ce que questions
+body: several weeks ago , i ' ve sent an inquiry about is it that / est-ce que interrogatives to the list . many of you took the time to answer to it , so i feel very sorry for not giving any summary of the replies before today . i have written one in french , which i display here . if some of you would like a translation , please ask and i ' ll write one . thanks aga"
+Ling:1601,Ling,LEGITIMATE,0,1,SPAM,0.0995141938328743,0.8757368326187134,0.024748897179961205,"subject: cahiers de l ' ilsl
+body: cahiers de l ' institut de linguistique et des sciences du langage ( universite de lausanne ; suisse ) le dernier numero des cahiers de l ' institut de linguistique et des sciences du langage de l ' universite de lausanne vient de paraitre : jakobson : est / ouest , 1915-1939 edite par patrick seriot et francoise gadet no9 , 1997 , 254 pages , 20 francs suisses ("
+Ling:900,Ling,LEGITIMATE,0,1,SPAM,0.0945659950375557,0.8929458856582642,0.012488091364502907,"subject: school in la with chinese as a second language
+body: query : friends of mine moved recently to la and they are looking for a good school where their daughter ( age 10 ) could continue her study of chinese , which she has studied for two years . please reply directly to me , as they do not use e-mail . thank you , alexander vovin vovin @ uhunix . uhcc . hawaii . edu"
+Ling:1512,Ling,LEGITIMATE,0,1,UNCERTAIN,0.4727809429168701,0.509393036365509,0.017826074734330177,"subject: code separation / mixing with minority langs
+body: summer course : code separation and code mixing in early bilingualism with minority languages san sebastian 9-11 july 1998 this course aims to show data from different bilingual countries in europe where we can find cases of early bilingual acquisition involving a majority and a minority language ( basque - spanish , irish - english , gae"
+Ling:2438,Ling,LEGITIMATE,0,1,SPAM,0.2326362133026123,0.7522702813148499,0.015093512833118439,"subject: first issue of language and linguistics
+body: we are pleased to announce the publication of the first issue of the new journal language and linguistics . the journal will appear twice a year in morocco . issue 1 , 1998 : studies in comparative linguistics table des matires / contents moha ennaji introduction frederick newmeyer preposition stranding : parametric variation and pragmatics fa"
+Ling:2107,Ling,LEGITIMATE,0,1,SPAM,0.21174325048923492,0.7724288105964661,0.015827873721718788,"subject: run-on words ?
+body: could anyone tell me why we have compound , run-on words in english orthography , like 's omething ' , 's omeone ' , ' therefore ' , ' whereas ' , ' everyone ' and so on ? is there any real linguistic phenomenon being captured here by omitting the usual word boundary in the spelling ? i find myself doing it with words like ' realtime ' and ' harddisk ' and i do n't kn"
+Ling:1138,Ling,LEGITIMATE,0,1,SPAM,0.012191648595035076,0.98087078332901,0.006937601137906313,"subject: books and articles on cd-rom
+body: this text is also available in german ( see below ) dear linguist readers throughout the last years the working conditions of many scientists have been profoundly changed through the introduction of modern data processing technology . almost every workplace is being equipped with a computer which , after hours or even days of patiently getting acquainted"
+Ling:1536,Ling,LEGITIMATE,0,1,SPAM,0.12817664444446564,0.8429446816444397,0.028878619894385338,"subject: shor
+body: the revival of the shor literaly language . irina nevskaya , mainz . summary the article is devoted to the present-day sociolinguistic situation in mountain shoriya ( russia , the south of western siberia , the kemerovo region ) . the indigenous population of mountain shoriya are the shors who speak one of the siberian turkic languages . the shor language has survived in spite "
+Ling:1645,Ling,LEGITIMATE,0,1,SPAM,0.3218550682067871,0.6603383421897888,0.017806563526391983,"subject: 50 + positions in japan : o - hayo sensei # 11 now available
+body: issue # 11 ( 6 / 16 / 97 ) of o - hayo sensei , the free e-mail newsletter of ( teaching ) jobs in japan , lists over 50 currently available positions . also included are current exchange rates , airfares , and a unique classified ad section that puts you in touch with japan / teaching-related information ( and people ! ) "
+Ling:2618,Ling,LEGITIMATE,0,1,SPAM,0.21525432169437408,0.7686808705329895,0.01606486178934574,"subject: obligatory clitic doubling
+body: hello , does anybody happen to know of languages ( other than albanian and macedonian ) which display obligatory clitic doubling of ( either accusative or dative ) dps ? any reference will be appreciated . please , write to me directly at : dalina . kallulli @ avh . unit . no thank you ! dalina kallulli"
+Ling:2270,Ling,LEGITIMATE,0,2,PHISHING,0.32366085052490234,0.04379861429333687,0.6325405836105347,"subject: learn french in quebec city
+body: des amis de l ' universite ' laval , ecole des langues vivantes m ' ont demande ' de poster cette annonce . = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = learn french in quebec city intensive french courses ( elementary , intermediate and advanced l"
+Ling:855,Ling,LEGITIMATE,0,1,SPAM,0.031048094853758812,0.9594894647598267,0.009462481364607811,"subject: journees de rochebrune 99
+body: 2nd and last call for papers - - - - - - - - - - - - - - - - - - - - - journes de rochebrune 1999 : rencontres interdisciplinaires sur les systemes complexes naturels et artificiels du 31 janvier 1999 au 6 fevrier 1999 . appel a communications theme des journes 1999 toutes indications disponibles : http : / / www . idiap . ch / ~ glotin / rb99 . html confli"
+Ling:2218,Ling,LEGITIMATE,0,1,SPAM,0.11960484087467194,0.8588157892227173,0.02157934196293354,"subject: lectureship in linguistics
+body: s c h o o l o f e n g l i s h a n d l i n g u i s t i c s u n i v e r s i t y o f d u r h a m lecturer in generative linguistics the successful candidate must have completed , or be in the process of completing , a doctorate , and must be able to demonstrate a strong research focus in historical linguistics ( phonology or syntax ) and / or romance linguist"
+Ling:2355,Ling,LEGITIMATE,0,1,SPAM,0.12496931105852127,0.8595534563064575,0.015477222390472889,"subject: g . j . ramstedt , biography
+body: memoires de la societe finno - ougrienne vol . 229 : biliktu bakshi . the knowledgeable teacher . g . j . ramstedt 's career as a scholar , by harry halen . viii + 371 + 16 p . + 1 map . isbn 952-5150 - 16 - x ( pb . ) , 952-5150 - 17 - 8 ( hb . ) . gustaf john ramstedt ( 1873-1959 ) is one of the brightest stars in the history of finnish learning . almo"
+Ling:1690,Ling,LEGITIMATE,0,2,PHISHING,0.638916015625,0.06688123941421509,0.2942027449607849,"subject: yan fu 's principles
+body: dear sir \ dear madame , i am an italian transalator . m languages are chinese and russian . i am interested in the theory of translation ( fanyi lilun ) . i would like to study yan fu and his principles "" xin , da , ya "" . where can i find materials ? is there anything about yan fu in internet ? thank you for attention . xiexie ni de bangzhu paolo galvagni , bo"
+Ling:1928,Ling,LEGITIMATE,0,1,SPAM,0.36255455017089844,0.6190895438194275,0.018355825915932655,"subject: chinese linguistics ; complete words of luo changpei
+body: the complete works of luo changpei will be published in 1999 by shandong education publishing house in china . a commemorative meeting will be held in beijing on the hundredth anniversary of the author 's birth , august 9 , 1999 . on the same occasion the luo changpei linguistics scholarship foundation will be announced . luo chan"
+Ling:2436,Ling,LEGITIMATE,0,1,SPAM,0.07517341524362564,0.9108086824417114,0.01401788555085659,"subject: jornadas
+body: lenguaje , ciencia y sociedad con motivo de la investidura del profesor noam chomsky como doctor honoriscausa por la universitat rovira i virgili , van a tener lugar en tarragona durante los das 26 , 27 y 28 de octubre de 1998 unas jornadas sobre lenguaje , ciencia y sociedad con la participacin de destacadas personalidades de cada uno de los mbitos temticos y del profesor "
+Ling:2180,Ling,LEGITIMATE,0,2,PHISHING,0.7353320717811584,0.1460873782634735,0.11858051270246506,"subject: re : portugal
+body: excuse me but . . . does anyone out there have experience of working in higher education in portugal - if so please get in touch . i need to talk to you ! !"
+Ling:2593,Ling,LEGITIMATE,0,1,SPAM,0.29805976152420044,0.6862169504165649,0.015723226591944695,"subject: world english ma
+body: school of english . university of leeds , leeds , ls2 9jt uk ma in english language and world englishes new ! ! ! first intake in 1998 ! ! ! this innovative ma offers the opportunity to study modern english language in its international context . this is an exciting and growing area in english language study . the ma is of particular relevance to those in britain an"
+Ling:876,Ling,LEGITIMATE,0,1,SPAM,0.05499589070677757,0.9318698048591614,0.013134347274899483,"subject: linguist / phonetic request for information
+body: dear linguist , this is a request for information regarding the kinds of pronunciation that are possible for a person who has no tongue , for the purpose of the editing of a novel set in 11th - 12th - century spain . a man has had his tongue removed at the root , so that he may not speak what he has seen . what sounds would he be able to m"
+Ling:2383,Ling,LEGITIMATE,0,1,SPAM,0.02097572200000286,0.9689740538597107,0.010050169192254543,"subject: natural language processing
+body: @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ * % _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ % % \ \ / / | _ _ _ | \ \ / / | _ _ | / \ | | % % \ \ / / | | _ \ \ / / | | / _ \ | | % % \ \ / / | | _ _ / / \ \ | | / _ _ _ \ | | _ _ _ % % \ _ _ / | _ _ _ _"
+Ling:194,Ling,LEGITIMATE,0,2,PHISHING,0.7907423973083496,0.07776573300361633,0.13149188458919525,"subject: obituary of zhou1 zu3 - mo2
+body: zhou zumo ( zhou1 zu3 - mo2 ) the noted chinese scholar zhou1 zu3 - mo2 died in a peking hospital on 14 january , 1995 . he was 80 years old . a professor at peking university and a native of peking , prof . zhou1 zu3 - mo2 was one of the world 's greatest experts on the written sources for chinese historical phonology . his principal works are the _ wen4"
+Ling:1400,Ling,LEGITIMATE,0,1,SPAM,0.028997311368584633,0.9607527256011963,0.010249909944832325,"subject: colloque : plurilinguisme et enseignement
+body: integrated in teh activities promoted by the grif ( groupe de reflexion interdisciplinaire sur le franais ) , the language department of the university of the algarve , faro , portugal , has promoted a scientific meeting on plurilingualism and teaching , to be held on the 4th and 5th of june . this meeting aims to foster the debate and the r"
+Ling:1548,Ling,LEGITIMATE,0,1,SPAM,0.25527989864349365,0.7275298833847046,0.017190176993608475,"subject: new service for linguist subscribers
+body: dear subscribers : the linguist list has just instituted a new service , which we ' re calling "" the notice board . "" the notice board can be found at : http : / / linguistlist . org / ~ notice / it is intended to help linguists make professional contacts and find practical information - - the kind of information that facilitates our professional"
+Ling:1754,Ling,LEGITIMATE,0,1,UNCERTAIN,0.39866873621940613,0.585967481136322,0.015363783575594425,"subject: the native tongue
+body: call for papers university of paris 7 - denis diderot 19-21 march 1999 international conference the native tongue / la langue maternelle deadline for receipt of abstracts : 30 may 1998 invited speakers : henri meschonnic , regine robin , rachel ertel , stella baruk , charles melman , morris halle , antoine culioli , claire blanche - benveniste abstracts are invited"
+Ling:568,Ling,LEGITIMATE,0,1,SPAM,0.080335833132267,0.9096587896347046,0.010005312040448189,"subject: language teaching lists
+body: hi , an acquaintance of mine who is on the net , but not on the list would like to know whether there is a list that discusses foreign language teaching ( like didactic hints , textbooks , classroom materials , jobs . . - much like linguist ) . if there is , send the relevant info to : birgit roller bowling green state university e-mail : birgitr @ bgnet . bg"
+Ling:2511,Ling,LEGITIMATE,0,1,SPAM,0.05843150615692139,0.9248553514480591,0.016713125631213188,"subject: semiotic circle of california
+body: = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = = ="
+Ling:334,Ling,LEGITIMATE,0,1,SPAM,0.062111660838127136,0.926252007484436,0.01163635402917862,"subject: job : japanese
+body: tohoku university , japan . the international student center invites applications for a zyokyoozyu ( equivalent to associate professor ) who can teach japanese and serve as international student adviser . specialty open , but experience in teaching japanese as a foreign language considered an asset . near - native competency in japanese required . ph . d . holder pref"
+Ling:2101,Ling,LEGITIMATE,0,1,SPAM,0.355285108089447,0.6039938926696777,0.04072094336152077,"subject: ua appeal : arief budiman
+body: urgent action appeal : re : the unhonorable discharge of dr . arief budiman from university of satya wacana , salatiga , indonesia dr . arief budiman , one of the most consistent defenders of freedom of speech in indonesia and an outspoken critic of indonesian government , was fired from his position as a senior lecturer in the post graduate department at t"
+Ling:392,Ling,LEGITIMATE,0,2,PHISHING,0.0366593562066555,0.8027623295783997,0.16057826578617096,"subject: five words in lots of languages
+body: content - length : 1883 dear wonderfully cooperative linguist readers , the reponse to my request for translations in lots of languages of the words : memory foot water sun fire was such that i now have 66 languages . i could do with lots more though , so if you can give me these words in a language which does n't appear in the list below , i 'd be gr"
+Ling:1895,Ling,LEGITIMATE,0,1,SPAM,0.0385662280023098,0.9518530964851379,0.00958067737519741,"subject: 6th international symposium on social communication - - cuba
+body: sixth international symposium on social communication santiago de cuba january 25-28 , 1999 the applied linguistics center of ministry of science , technology and environment in santiago de cuba , sponsored by the linguists association of cuba , the santiago de cuba higher institute for the medical sciences and the univers"
+Ling:866,Ling,LEGITIMATE,0,2,PHISHING,0.04118642210960388,0.017568767070770264,0.9412447810173035,"subject: urgent ! "" lehrstuhl fuer allgemeine sprachwissenschaft "" vacancy
+body: urgent ! ! please do not send in applications yet . the official period for application has not yet begun . it is expected to begin mid - january and end about six weeks later . we will keep you informed . sincerely henriette visser"
+Ling:2596,Ling,LEGITIMATE,0,1,SPAM,0.2884335219860077,0.6912400126457214,0.020326480269432068,"subject: seeking spanish editor / translator
+body: new england 's largest translation company , located in cambridge , seeks expert native spanish ability for editing and proofreading technical and commercial material that has been translated into spanish . some translation . this is a full-time , in-house position . minimum 3 years full-time editing / translating experience or equivalent . salary"
+Ling:450,Ling,LEGITIMATE,0,1,SPAM,0.16841308772563934,0.8147333860397339,0.01685350388288498,"subject: 32 . linguistisches kolloquium kassel
+body: 32nd colloquium of linguistics all fields of linguistics september 17-19 , 1997 university of kassel germany ab sofort koennen sie die neuesten informationen , darunter das aktuelle programm , termin - und adressenuebersichten sowie eine formularmaske zur anmeldung als passiver teilnehmer am kongress im www abrufen : http : / / www . uni-kassel "
+Ling:877,Ling,LEGITIMATE,0,2,PHISHING,0.08880797773599625,0.7649596333503723,0.14623238146305084,"subject: arabic studies
+body: dear linguists . one of my fellow students would like to study modern arabic language and culture etc . in an arabic speaking country for half a year maybe one year . but she could n't get any help from her danish university . can anyone help us with names and adresses of universities that take foreign students . thanks in advance . please answer directly to me . seba"
+Ling:2309,Ling,LEGITIMATE,0,1,SPAM,0.09798354655504227,0.8847604990005493,0.017255965620279312,"subject: journal langues ( call ) - revue langues ( appel )
+body: appel a communications = = = = = = = = = = = = = = = = = = = = = = la revue langues vient de publier son premier numro . le second sortira en dcembre 1998 . nous lanons maintenant un appel communications pour le troisime numro . c ' est une publication trimestrielle ( quatre numros par an ) . cette publication , principalement franc"
+Ling:2675,Ling,LEGITIMATE,0,1,UNCERTAIN,0.4889105558395386,0.4950065016746521,0.016082871705293655,"subject: asian - language translators / editors needed
+body: arial translations , one of the country 's best-recognized asian - language translation firms for high-tech , has immediate openings for translators , editors and proofreaders proficient in japanese , chinese ( both simplified and traditional ) and korean . both on-site ( full time ) and off-site ( contractor ) opportunities are availabl"
+Ling:2526,Ling,LEGITIMATE,0,2,UNCERTAIN,0.4793832302093506,0.09332824498414993,0.42728859186172485,"subject: i . vedder , dunque l ' italia ha perso il suo fascino ?
+body: a recent publication of holland academic graphics : dunque l ' italia ha perso il suo fascino ? io penso di no door ineke vedder in dit boek wordt verslag uitgebracht van een onderzoek naar het ar - gumenterend schrijven in een tweede taal ( t2 ) door nederlandse stu - denten italiaans . om in t2 een argumentatieve tekst te ku"
+Ling:2417,Ling,LEGITIMATE,0,2,UNCERTAIN,0.5361374616622925,0.0992073342204094,0.36465519666671753,"subject: g . mulder , indirecte en directe directieven
+body: indirecte en directe directieven . een analytisch en empirisch onderzoek naar taalhandelingen in het spaans door gijs mulder de lingustische structuren waarin verzoeken en andere directieve taalhandelingen worden uitgedrukt zijn heel uiteenlopend . direc - tieven zijn vaak indirect , omdat de spreker niet alleen bedoelt wat hij letterlij"
+Ling:1694,Ling,LEGITIMATE,0,1,SPAM,0.01043112576007843,0.9828926920890808,0.0066762096248567104,"subject: nominalization in spanish
+body: can anyone refer us to studies on processes of nominalization , especially of infinitivs , in spanish ? please , send your answers to ebogomil @ estud . colmex . mx i will send a summary of the answers to the list . thanks in advance , elena bogomilova lozanova"
+Ling:2704,Ling,LEGITIMATE,0,1,SPAM,0.17369462549686432,0.8133796453475952,0.012925751507282257,"subject: german in nova scotia
+body: several decades ago i collected some interesting songs and a neijohrspruch from lunenburg county , nova scotia . is anyone interested in them ? if so please get in touch with me : dwiles @ ccs . carleton . ca"
+Ling:1318,Ling,LEGITIMATE,0,1,SPAM,0.09255693852901459,0.8940115571022034,0.013431509956717491,"subject: armenian linguistics
+body: * * * call for papers * * * sixth international conference on armenian linguistics - institut national des langues et civilisations orientales ( inalco ) , paris , july 5 - 9 , 1999 papers will not be restricted in terms of topic or theoretical approach . workshops will be organized according to paper proposals . we invite papers on the following topics ( the li"
+Ling:2741,Ling,LEGITIMATE,0,1,SPAM,0.14486704766750336,0.8414719104766846,0.013661014847457409,"subject: desparately seeking
+body: i am trying to get hold of a copy of a book reviewed in language last year : yolanda lastra ( 1992 ) sociolinguistica para hispanoamericanos . mexico city : el colegio de mexico none of the obvious people to get in touch with have answered my e-mail . does anyone on this list know how / where i can find this book ? even a snail-mail address for el colegio de mexi"
+Ling:1453,Ling,LEGITIMATE,0,1,SPAM,0.27876174449920654,0.7061548829078674,0.01508335955440998,"subject: unfolding perceptual continua - - bisca-98
+body: istituto mitteleuropeo di cultura - mitteleuropaeisches kulturinstitut bisca-98 bolzano international school in cognitive analysis unfolding perceptual continua bolzano , september 7-11 recent problems raised by cognitive science , such as the perception of forms , the recognition of natural languages , the problems of common sense , na \ 2"
+Ling:1225,Ling,LEGITIMATE,0,1,SPAM,0.26686403155326843,0.7142469882965088,0.018889017403125763,"subject: languages of the world , institute of linguistics , moscow
+body: languages of the world publication - languages of the world , institute of linguistics , moscow languages of the world is an encyclopedic multi-volume publication . each volume is devoted to one particular genetic or areal group of languages . all articles are written in russian by the leading authorities of russia and some "
+Ling:2306,Ling,LEGITIMATE,0,1,UNCERTAIN,0.4623073935508728,0.5214706063270569,0.016221998259425163,"subject: _ rightward movement _ review - - i
+body: [ editor 's note : this is part one of a two part review . the second part appears in the next issue of linguist ] beerman , dorothee , david leblanc , & henk van riemsdijk , eds . ( 1997 ) rightward movement ( linguistik aktuell 17 ) amsterdam : benjamins . 406 pp . this is a proceedings volume collecting together papers presented in oct . 1995 a"
+Ling:105,Ling,LEGITIMATE,0,1,SPAM,0.26905587315559387,0.7113911509513855,0.01955297961831093,"subject: specialization in brazilian indigenous languages
+body: specialization in brazilian indigenous languages this specialization program intends to prepare linguists to do research on indigenous languages from brazil providing intensive training on methodologies for description and analysis of data as well as on the evaluation and reanalysis of published and unpublished materials on brazilian "
+Ling:2213,Ling,LEGITIMATE,0,2,UNCERTAIN,0.48656120896339417,0.3156026601791382,0.19783613085746765,"subject: re : 3 . 376 help re : iaupe
+body: ? hay alguien que sepa como se puede comunicar con los ordenadores de la universidad de texas ? es que busco informacion sobre el programa de educacion bilingue de los distintos condados que forman la ciudad de austin y areas limitrofes . . . gracias . . . brett"
+Ling:1936,Ling,LEGITIMATE,0,1,SPAM,0.02907397411763668,0.9623988270759583,0.008527218364179134,"subject: q : wordnet in spanish ?
+body: hello , does anybody know if there is something like wordnet for spanish ? pablo accuosto accuosto @ fing . edu . uy"
+Ling:1308,Ling,LEGITIMATE,0,1,SPAM,0.24563497304916382,0.736798882484436,0.01756611280143261,"subject: books on written language & literacy
+body: john benjamins publishing would like to call your attention to the following new titles in the field of written language & literacy : writing and identity the discoursal construction of identity in academic writing roz ivanic 1997 xiv , 346 pp . studies in written language and literacy , 5 us / canada : cloth : 1 [num] 322 x price : us $ 89 . 00 "
+Ling:479,Ling,LEGITIMATE,0,1,SPAM,0.012476158328354359,0.979260265827179,0.0082636047154665,"subject: teaching job of french and german in korea
+body: french and french teacher in korea ; the language research center of chonnam national university is looking for one german and one french instructor . we require the teacher to hold ph . d . or ma in tesl / tefl , language acquisition , curriculum and materials development , bilingual education , call , or related fields , and preferably a "
+Ling:655,Ling,LEGITIMATE,0,1,SPAM,0.25948837399482727,0.7179021239280701,0.022609496489167213,"subject: book : ferdinand de saussure - "" curs de lingvistica generala ""
+body: ferdinand de saussure - "" curs de lingvistica generala "" , translated by laura and radu daniliuc isbn 973- [num] - 4 - 0 , pub . date : 07 / 15 / 98 cuvintul nostru publishing house , pb , 200 pp . , 24 . 99 $ there is absolutely no need today to present the book f . de saussure - "" course of general linguistics "" . thi"
+Ling:719,Ling,LEGITIMATE,0,1,UNCERTAIN,0.4049345552921295,0.5673440098762512,0.027721436694264412,"subject: hypermedia in den geisteswissenschaften
+body: an alle interessentinnen und interessenten von hypermedia - anwendungen und entwicklungen : der arbeitskreis hypermedia der gesellschaft fuer linguistische datenverarbeitung ( gldv ) ( leiterin des aks : dr . angelika storrer , ids mannheim ) wird sein naechstes arbeitstreffen am 20 . juni 1997 am institut fuer kommunikationsforschung und phon"
+Ling:533,Ling,LEGITIMATE,0,1,SPAM,0.07890705019235611,0.9018712043762207,0.019221752882003784,"subject: thai lang school
+body: * * * * * announcement * * * * * the institute of language and culture for rural development , mahidol university will offer the regular and intensive courses "" thai for non-native speakers "" to the public in summer 1995 . both courses are basic courses for beginners who do not have any previous knowledge of thai . students will acquire listening and speaking skills"
+Ling:2752,Ling,LEGITIMATE,0,1,SPAM,0.026988381519913673,0.9311589598655701,0.04185270890593529,"subject: position : hamada , japan
+body: please do n't apply by email . english teacher . full - time , 25-30 teaching hours / week . 250 , 000yen / month . travel allowance of 200 , 000 yen . teach in the beautiful countryside with a beach nearby . teach esl to all ages but must like children . university degree required . sponsorship available . fully furnished apartment at 48 , 000yen / month ."

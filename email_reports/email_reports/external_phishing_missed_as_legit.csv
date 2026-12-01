@@ -1,0 +1,50 @@
+row_id,source,label,y,pred,verdict,p_legit,p_spam,p_phish,text
+phishing_pot:sample-11737.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.9418103694915771,0.010858391411602497,0.04733115807175636,"subject: New cPanel and RDP stock added
+body: New cPanel and RDP stock added
+Visit: [url] t6wer.cc"
+phishing_pot:sample-10539.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.9228140711784363,0.04541442170739174,0.03177155554294586,"subject: Introducing the Xaman Desktop App – Built from Your Feedback
+body: We’re excited to share an important milestone in the evolution of Xaman.
+Following consistent feedback from our community, one request stood out clearly: a standalone desktop experience that enables smoother, more seamless interaction. We listened—and today, we’re pleased to announce the first release of the Xaman Desktop "
+phishing_pot:sample-10241.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.9946488738059998,0.0024581043981015682,0.0028930779080837965,"subject: Luma - Full Stack take-home
+body: Hi,
+Following up on our conversation about the Senior Full Stack Engineer (Node.js)
+role on Luma at Dotmatics. Below is the take-home exercise we use at this stage.
+It is scoped to roughly half a day of focused work.
+Assessment repository:
+[url] github.com
+Getting started:
+1. Clone the repository.
+2. Read README.md, then ASSIGNMENT.md, then EVALUATION.md."
+phishing_pot:sample-12328.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.9595004320144653,0.025868970900774002,0.014630606397986412,"subject: AARP membership helps you make more of summer
+body: Discover what AARP offers this spring
+This is a Paid Advertisement.
+To opt out of this advertiser's mailings please click
+here
+or write to 2803 Philadelphia Pike Suite B #1226 Claymont, DE [num] ."
+phishing_pot:sample-8757.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.9810717701911926,0.005109736230224371,0.01381844375282526,"subject: [projectdiscovery/nuclei] Release v3.7.0 - v3.7.0
+body: ## What's Changed
+### 🎉 New Features
+* Added `cdp-endpoint` option to allow users to specify a WebSocket endpoint for control in headless mode by @dwisiswant0 in [url] github.com
+* Added RSYNC module by @Mzack9999 in [url] github.com
+### 🐞 Bug Fixes
+* Fixed resume file path condition by @dogancanbakir in [url] github.com
+* Fixed race"
+phishing_pot:sample-10644.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.7095381021499634,0.2551802694797516,0.03528169170022011,"subject: Olux Shop - We back now! We updated the system.
+body: Hello
+Welcome to Olux Shop All Tools Shop!
+Why Olux?
+Flexible prices (seller sets the price)
+24/7 Online Support fast and user friendly
+Fair refund policy
+Growing number of sellers
+Smooth system for tools and services
+What tools Olux offer?
+SMTP Services Country/Hosting/Webmail Filters and you can send a test message to your email befo"
+phishing_pot:sample-9238.eml,phishing_pot,PHISHING,2,0,LEGITIMATE,0.988614559173584,0.0037670903839170933,0.007618365343660116,"subject: AI agent running by tonight?
+body: Hey Corvo,
+Quick question — could your team have a working AI agent by tonight if you wanted one?
+Not a prototype. Not a demo. Actually running in your Slack, answering questions, doing tasks.
+Most teams think this takes weeks. It does not.
+We have deployed teams similar to yours in under 4 hours.
+If you are curious: [url] openclawsetup.dev
+H. from OpenC"

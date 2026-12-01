@@ -1,0 +1,210 @@
+{
+  "version": "v6",
+  "internal": {
+    "n_legit": 1600.0,
+    "n_spam": 1327.0,
+    "n_phish": 755.0,
+    "macro_f1": 0.9713207429016496,
+    "accuracy": 0.9750135795763172,
+    "phish_recall": 0.9960264900662251,
+    "phish_malicious_caught": 1.0,
+    "phish_to_legit": 0.0,
+    "legit_false_alert": 0.016875,
+    "legit_to_phish": 0.01125,
+    "spam_recall": 0.9532780708364732,
+    "ece": 0.0057,
+    "uncertain_rate": 0.0035306898424769147
+  },
+  "external": {
+    "n_legit": 6224.0,
+    "n_spam": 3910.0,
+    "n_phish": 2623.0,
+    "macro_f1": 0.9604492303543957,
+    "accuracy": 0.96519557889786,
+    "phish_recall": 0.9889439573008006,
+    "phish_malicious_caught": 0.9973313000381243,
+    "phish_to_legit": 0.002668699961875715,
+    "legit_false_alert": 0.022654241645244214,
+    "legit_to_phish": 0.006587403598971722,
+    "spam_recall": 0.929923273657289,
+    "ece": 0.0075,
+    "uncertain_rate": 0.008779493611350631
+  },
+  "external_dev": {
+    "n_legit": 2000.0,
+    "n_spam": 2000.0,
+    "n_phish": 1127.0,
+    "macro_f1": 0.9635380354293867,
+    "accuracy": 0.9670372537546323,
+    "phish_recall": 0.9787045252883763,
+    "phish_malicious_caught": 0.9964507542147294,
+    "phish_to_legit": 0.00354924578527063,
+    "legit_false_alert": 0.014,
+    "legit_to_phish": 0.007,
+    "spam_recall": 0.9415,
+    "ece": 0.0082,
+    "uncertain_rate": 0.0039009167154281255
+  },
+  "targets": [
+    [
+      "external phishing recall",
+      "0.989",
+      0.9,
+      "PASS"
+    ],
+    [
+      "external phishing -> legitimate",
+      "0.003",
+      0.05,
+      "PASS"
+    ],
+    [
+      "external legit false alerts",
+      "0.023",
+      0.05,
+      "PASS"
+    ]
+  ],
+  "determinism": {
+    "max_prob_diff_repeat": 0.0,
+    "max_prob_diff_single_vs_batch": 5.364418029785156e-07,
+    "label_changes_repeat": 0
+  },
+  "perturbation_worst": 0.13777777777777778,
+  "seed_agreement": {
+    "42 vs 7": 0.9731128008152387,
+    "42 vs 123": 0.9800109743670142
+  },
+  "inference_config": {
+    "labels": {
+      "0": "LEGITIMATE",
+      "1": "SPAM",
+      "2": "PHISHING"
+    },
+    "max_length": 384,
+    "tail_tokens": 96,
+    "temperature": 1.5402880907058716,
+    "phishing_threshold": 0.05,
+    "uncertain_below": 0.6,
+    "base_model": "distilbert-base-uncased",
+    "trained": "2026-11-11 09:44",
+    "version": "v6"
+  },
+  "dedup": {
+    "label_conflicts_dropped": 2,
+    "exact_duplicates_dropped": 5522,
+    "train_near_copies_of_dev_or_test_dropped": 277,
+    "dev_near_copies_of_test_dropped": 14,
+    "near_duplicate_clusters": 3455
+  },
+  "shortcut_check": {
+    "tfidf_val_macro_f1": 0.9677,
+    "tfidf_external_macro_f1": 0.9052,
+    "source_predictability": {
+      "LEGITIMATE": {
+        "accuracy": 0.981,
+        "chance": 0.378
+      },
+      "PHISHING": {
+        "accuracy": 0.964,
+        "chance": 0.414
+      },
+      "SPAM": {
+        "accuracy": 0.952,
+        "chance": 0.465
+      }
+    }
+  },
+  "comparison_previous_vs_v6_all": null,
+  "data": [
+    {
+      "source": "CEAS_08",
+      "role": "train",
+      "file": "CEAS_08.csv",
+      "raw_rows": 39154,
+      "raw_label_counts": {
+        "1": 21842,
+        "0": 17312
+      },
+      "kept_rows": 39154
+    },
+    {
+      "source": "SpamAssassin",
+      "role": "train",
+      "file": "SpamAssasin.csv",
+      "raw_rows": 5809,
+      "raw_label_counts": {
+        "0": 4091,
+        "1": 1718
+      },
+      "kept_rows": 5809
+    },
+    {
+      "source": "Nazario",
+      "role": "train",
+      "file": "Nazario.csv",
+      "raw_rows": 1565,
+      "raw_label_counts": {
+        "1": 1565
+      },
+      "kept_rows": 1565
+    },
+    {
+      "source": "Nigerian_Fraud",
+      "role": "train",
+      "file": "Nigerian_Fraud.csv",
+      "raw_rows": 3332,
+      "raw_label_counts": {
+        "1": 3332
+      },
+      "kept_rows": 3332
+    },
+    {
+      "source": "Enron",
+      "role": "split",
+      "file": "Enron.csv",
+      "raw_rows": 29767,
+      "raw_label_counts": {
+        "0": 15791,
+        "1": 13976
+      },
+      "kept_rows": 29767
+    },
+    {
+      "source": "Ling",
+      "role": "external",
+      "file": "Ling.csv",
+      "raw_rows": 2859,
+      "raw_label_counts": {
+        "0": 2401,
+        "1": 458
+      },
+      "kept_rows": 2859
+    },
+    {
+      "source": "phishing_pot",
+      "role": "train (<=2024) / dev (2025) / external (>=2026)",
+      "commit": "78be141545ed9e56eefb857808ac78e83eb81b81",
+      "raw_rows": 12864,
+      "kept_rows": 8497,
+      "by_role": {
+        "train": 3997,
+        "external": 3000,
+        "dev": 1500
+      }
+    }
+  ],
+  "phishing_pot_commit": "78be141545ed9e56eefb857808ac78e83eb81b81",
+  "split_design": {
+    "phishing_pot": "train <= 2024, dev 2025, test >= 2026",
+    "enron": {
+      "train": 50,
+      "dev": 25,
+      "external": 25
+    },
+    "fully_unseen_test_sources": [
+      "Ling",
+      "TREC_06"
+    ]
+  }
+}
